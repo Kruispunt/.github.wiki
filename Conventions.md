@@ -1,0 +1,1 @@
+This is where can talk about the general conventions and scope of the project
